@@ -4,7 +4,7 @@ import ParticleField from "../components/ParticleField";
 function Experience() {
   const experience = [
     {
-      title: "Software Engineering Intern",
+      title: "Software Developer Intern",
       company: "Snowflake",
       date: "May 2026 \u2013 Present",
       logoSrc: "snowflake.png",
